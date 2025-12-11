@@ -1,0 +1,291 @@
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+                                    /*  HOME   */
+
+.home {
+    text-align: center;
+    padding: 120px 20px;
+
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0.9)),
+        url("Andromeda_Galaxy_2025.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    font-family: cursive;
+}
+
+#home {
+    position: relative;
+    padding: 120px 20px;
+
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0.9)),
+        url("Andromeda_Galaxy_2025.png");
+    background-size: cover;
+    background-position: center;
+}
+
+#home::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 4px; 
+    background: linear-gradient(90deg, #1b1c1c, #040404, #4f5050, #020202);
+    background-size: 200% 100%;
+    animation: Line 5s linear infinite;
+}
+
+
+@keyframes Line {
+    0% {
+        background-position: 0% 0;
+        box-shadow: 0 0 2px hsl(180, 1%, 17%);
+    }
+    50% {
+        background-position: 150% 0;
+        box-shadow: 0 0 10px #474747;
+    }
+    100% {
+        background-position: 300% 0;
+        box-shadow: 0 0 2px hsl(180, 1%, 17%);
+    }
+}
+
+
+                                    /* Global */
+
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: white;
+
+        background:
+            radial-gradient(circle at 20% 30%, rgba(21, 115, 136, 0.08), transparent 60%),
+            radial-gradient(circle at 80% 70%, rgba(100,100,255,0.05), transparent 60%),
+            radial-gradient(circle at 80% 90%, rgba(111, 201, 58, 0.05), transparent 60%),
+            linear-gradient(#000000, #060606, #0b0b0b);
+        background-attachment: fixed;
+    }
+
+
+                                    /* Header / Nav */
+
+
+header {
+    position: sticky;
+    top: 0;
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(10px);
+    z-index: 1000;
+    font-family: cursive;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 15px;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+}
+
+.menu-btn {
+    display: none;
+    font-size: 2rem;
+    cursor: pointer;
+}
+
+
+                                    /* Home Section */
+
+
+.home {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.profile-img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    border: 3px solid rgba(255,255,255,0.3);
+}
+
+.bio {
+    max-width: 700px;
+    margin: 20px auto;
+    opacity: 0.9;
+}
+
+.cta-buttons .btn,
+.btn2 {
+    padding: 10px 20px;
+    text-decoration: none;
+    color: white;
+    border-radius: 10px;
+    border: 1px solid white;
+    transition: 0.3s;
+    margin: 5px;
+}
+
+.btn:hover,
+.btn2:hover {
+    background: white;
+    color: black;
+}
+
+
+
+                                    /* Projects Section */
+
+
+.projects {
+    padding: 60px 20px;
+    text-align: center;
+    font-family: cursive;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+.project-card {
+    background: rgba(255,255,255,0.08);
+    padding: 20px;
+    border-radius: 15px;
+    backdrop-filter: blur(8px);
+}
+
+.project-card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.project-link {
+    margin-top: 10px;
+    display: inline-block;
+    color: white;
+    border: 1px solid white;
+    padding: 6px 12px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.project-link:hover {
+    background: white;
+    color: black;
+}   
+
+.bar {
+    background: rgba(255,255,255,0.2);
+    height: 8px;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.bar span {
+    display: block;
+    height: 100%;
+    background: white;
+    border-radius: 5px;
+}
+
+
+                                    /* Skills Section */
+
+
+.skills {
+    padding: 60px 20px;
+    text-align: center;
+    font-family: cursive;
+}
+
+.skills-grid {
+    display: grid;
+    max-width: 900px;
+    margin: 0 auto;
+    gap: 20px;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+.skill-box {
+    background: rgba(255,255,255,0.08);
+    padding: 20px;
+    border-radius: 12px;
+    backdrop-filter: blur(6px);
+}
+
+
+                                    /* Contact Section */
+
+
+.contact {
+    padding: 60px 20px;
+    text-align: center;
+    font-family: cursive;
+}
+
+.social-links a {
+    color: white;
+    padding: 5px 10px;
+    border: 1px solid white;
+    margin: 5px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.social-links a:hover {
+    background: white;
+    color: black;
+}
+
+
+                                    /* Footer */
+
+
+footer {
+    text-align: center;
+    padding: 20px;
+    opacity: 0.7;
+}
+
+@media (max-width: 768px) {
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        background: rgba(0,0,0,0.8);
+        position: absolute;
+        right: 20px;
+        top: 60px;
+        padding: 20px;
+        border-radius: 10px;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+}
